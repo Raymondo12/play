@@ -1,0 +1,53 @@
+
+1-	Automation and Operational efficiency
+One area I would like to improve is expanding and improving automation to reduce manual and repetitive tasks. Although I have made progress in developing and implementing ansible playbooks, there are still opportunities to improve efficiency, standardization and consistency across Linux environment. For example, onboard all GCE hosts to ansible. 
+My goal is to  develop more reusable automation
+
+
+
+
+
+
+
+Based on your experience as a Linux Systems Administrator, your work with Ansible automation, Linux infrastructure, vulnerability remediation, patch management, and system troubleshooting, I would recommend focusing on these three areas for your 2026 Arvest performance review:
+- Automation and operational efficiency – Accountability, Critical Thinking.
+- Technical knowledge and professional development – Growth Mindset, Adaptability.
+- Documentation, communication, and collaboration – Communication, Collaboration, Customer Focus.
+These areas demonstrate your willingness to improve while building on your existing technical strengths.
+
+1. Automation and Operational Efficiency
+One area I would like to improve is expanding automation to reduce manual and repetitive tasks. Although I have made progress in developing and implementing Ansible playbooks, there are still opportunities to improve efficiency, standardization, and consistency across Linux environments.
+My goal is to develop more reusable automation solutions, improve testing and error handling, reduce manual intervention, and measure improvements in task execution time. This will strengthen my Accountability and Critical Thinking skills.
+2. Technical Knowledge and Professional Development
+I would like to continue expanding my technical expertise in Linux administration, cloud infrastructure, security hardening, vulnerability remediation, and advanced Ansible automation.
+My action plan is to dedicate more time to technical training, hands-on lab testing, and relevant professional certifications. I would also appreciate opportunities to participate in more complex infrastructure projects to strengthen my problem-solving skills, Adaptability, and Growth Mindset.
+3. Documentation, Communication, and Collaboration
+I see opportunities to improve technical documentation, knowledge sharing, and proactive communication with team members and stakeholders. Some complex troubleshooting activities could benefit from better documentation and earlier collaboration.
+Moving forward, I plan to document technical solutions and operational procedures more consistently, provide regular project updates, and share knowledge with team members. Regular feedback from my supervisor will also help me identify additional areas for improvement.
+These efforts will strengthen my Communication, Collaboration, Accountability, and Customer Focus while contributing to the team's overall success.
+
+
+
+
+1. Patch Management and Compliance
+Throughout 2026, I consistently maintained a monthly Linux patching success rate above 90%, despite multiple technical and operational blockers. I proactively addressed patching failures and worked to ensure systems remained secure, compliant, and up to date. These efforts helped reduce security risks, improve system reliability, and support the organization's vulnerability management objectives.
+Core Behaviors: Accountability, Critical Thinking, and Customer Focus.
+2. Automation and Process Improvement
+One of my key accomplishments was expanding automated patching across multiple Linux distributions.
+•	Successfully onboarded Ubuntu hosts to automated patching using Bash scripting, with patching scheduled during the first and third weeks of each month.
+•	Successfully onboarded SUSE hosts to Ansible-based automated patching.
+•	Continued improving existing patching automation to reduce manual intervention, increase operational efficiency, and ensure consistency across Linux environments.
+These initiatives helped reduce repetitive tasks, improve patching coverage, and streamline patch management processes.
+Core Behaviors: Adaptability, Growth Mindset, Critical Thinking, and Accountability.
+3. Technical Troubleshooting and Collaboration
+I demonstrated strong technical troubleshooting and problem-solving skills by proactively investigating and resolving various Linux infrastructure and patching issues, including:
+•	Repository and subscription-related issues.
+•	Package conflicts and dependency failures.
+•	Insufficient disk space on critical filesystems.
+•	Network connectivity, firewall, and authentication issues.
+•	Operating system and security vulnerability remediation.
+•	Ansible automation and patch execution failures.
+I collaborated with other technical teams to identify root causes, resolve blockers, and minimize operational disruptions. I also maintained effective communication with stakeholders regarding patching progress, outstanding issues, and remediation efforts.
+Core Behaviors: Critical Thinking, Collaboration, Communication, Accountability, and Customer Focus.
+Overall, I am proud of my contributions to improving Linux patching compliance, expanding automation coverage, reducing security risks, and maintaining a reliable Linux infrastructure throughout 2026.
+
